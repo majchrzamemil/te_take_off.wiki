@@ -26,3 +26,17 @@ enum OpinonType {
    drunk,
    late,
 }
+
+# Endpoints
+
+/register\
+/login\
+/get_opinions?tel_nr=500700800\
+/add_opinion - POST JSON\
+```
+{
+  "tel_nr": 500700800,
+  "opinion_type": "abusive",
+  "comment": "some comment"
+}
+```
